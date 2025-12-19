@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "1051263320962",
+    "project_id": "healthyway-9aa0a",
+    "storage_bucket": "healthyway-9aa0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051263320962:android:e85a6e1fb8aa0ba72b459b",
+        "android_client_info": {
+          "package_name": "com.example.healthyway"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1051263320962-sh3kq54ggmeu4kaenn5g03bbqna6s836.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoHbZvA17Syd83AGDn0T_BpRBv_bzBtRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1051263320962-sh3kq54ggmeu4kaenn5g03bbqna6s836.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1051263320962-8le6lcmahb3na1bhamiiaqve5va69g5j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthyway"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051263320962:android:5492fb4aac8b9fae2b459b",
+        "android_client_info": {
+          "package_name": "com.example.healthyway_new"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1051263320962-sh3kq54ggmeu4kaenn5g03bbqna6s836.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoHbZvA17Syd83AGDn0T_BpRBv_bzBtRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1051263320962-sh3kq54ggmeu4kaenn5g03bbqna6s836.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1051263320962-8le6lcmahb3na1bhamiiaqve5va69g5j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthyway"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
